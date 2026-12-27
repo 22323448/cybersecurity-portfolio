@@ -1,10 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36886985/README.md)
-# Task 2: Quarterly User Access Review
-
-> **For your certificate you only need the steps in START-HERE.md.** This file describes the full project. It is optional.
-
-**Field:** Cyber Security · **Level:** Foundation · **Time:** about 11 hours
-
 ## The situation
 
 Ghatpath Coach Lines Pvt Ltd (fictional) runs sleeper and seater coaches from Kolhapur to Pune, Mumbai, Belagavi, Goa and Hyderabad. It has a head office with a call centre, four depots and about 210 staff. Its IT team is five people, and one of them is the security lead.
